@@ -29,7 +29,7 @@ requirements:
     - setuptools
   run:
     - absl-py
-    - mujoco >=3.13.0
+    - mujoco >=4.0.0
     - numpy
     - python >=${{ python_min }}
     - warp-lang >=1.15
@@ -39,6 +39,8 @@ requirements:
     - fsspec
     - typing-extensions
     - zipp
+    # Temporary dep for [rendering]. Should go in subpackage (needs admin request).
+    - pillow
 
 tests:
   - python:
